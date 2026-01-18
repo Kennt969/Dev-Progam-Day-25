@@ -1,0 +1,12 @@
+#formMessage {
+    margin-top: 10px;
+    font: 14px;
+}
+
+.succes {
+    color: green;
+}
+
+.error {
+    color: red;
+}

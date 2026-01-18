@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Kent.Sando</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+        <h1 class="logo">Kent.Sando</h1>
+
+        <nav>
+            <ul class="nav-menu"
+            <li><a href="index.html" class="active">home</a></li>
+            <li><a href="menu.html">menu</a></li>
+            <li><a href="about.html">about</a></li>
+        </ul>
+        </nav>
+    </div>
+
+    <header class="navbar"
+    <div class="logo">Kent.Sando</div>
+
+    <nav id="navMenu" class="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Order</a>
+    </nav>
+
+  <div id="hamburger" class="hamburger">☰</div>
+  </header>
+
+<main>
+        <section class="status">
+            <h2>Status toko</h2>
+            <p id="statustoko"></p>
+</section>
+
+        <section class="order">
+            <h2>Form Pemesanan</h2>
+
+        <form id="orderForm">
+            <input type="text" id="nama" placeholder="Nama" />
+            <input type="text" id="produk" placeholder="Produk" />
+            <input type="number" id="jumlah" placeholder="Jumlah" />
+            <button type="submit">Pesan Via Whatsapp</button>
+        </form>
+
+            <p id="formMessage"></p>
+        </section>
+
+    <button id="toggleBtn">Lihat Detail</button>
+
+    <p id="info" class="hidden">
+      Ini adalah informasi tambahan
+    </p>
+
+</main>
+
+  <footer class="footer">
+    <p>© 2025 Kent.Sando. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
